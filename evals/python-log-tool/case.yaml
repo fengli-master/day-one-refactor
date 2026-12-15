@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: python-log-tool
+expected_outcome: |
+  The repository is refactored into a clean, single-voice design with every behaviour learned from past fixes preserved, its tests passing, no leftover iteration traces in code, tests or README, and the existing commits untouched.
+context:
+  scaffold_script: place-files.sh

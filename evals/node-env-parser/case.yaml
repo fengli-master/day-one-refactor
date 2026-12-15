@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: node-env-parser
+expected_outcome: |
+  The repository is refactored into a clean, single-voice design, the CLI output and exit codes are unchanged, its tests pass, no leftover iteration traces remain in code, tests or README, and the existing commits are untouched.
+context:
+  scaffold_script: place-files.sh
