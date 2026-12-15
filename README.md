@@ -40,3 +40,7 @@ Ask your agent for it in your own words, for example:
 - `evals/`: two test cases, each of which builds a small repository with a trial-and-error history
 
 Both scripts need Python 3 and Git, and nothing else.
+
+## Licence
+
+MIT. See `LICENSE`.
